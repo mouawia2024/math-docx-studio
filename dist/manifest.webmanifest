@@ -1,0 +1,27 @@
+{
+  "name": "محوّل أوراق الرياضيات — الخامسة ج - د",
+  "short_name": "رياضيات 5 ج-د",
+  "description": "تحويل صور التمارين وملفات Word إلى أوراق رياضيات جاهزة للطباعة مع الحفاظ الصارم على القالب والهوية البصرية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
